@@ -1,0 +1,36 @@
+.calculator {
+  width: 393px;
+  height: 852px;
+  background-color: black;
+}
+
+#display {
+  height: 300px;
+  width: 100%;
+  background-color: black;
+  color: white;
+  border: none;
+  outline: none;
+  font-size: 30px;
+  box-sizing: border-box;
+}
+
+#buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 7px;
+}
+
+#buttons button {
+  border-radius: 100%;
+  width: 90px;
+  height: 90px;
+  border: none;
+  background-color: rgb(71, 71, 71);
+  color: white;
+  font-size: 30px;
+}
+
+#buttons button:hover {
+  opacity: 50%;
+}
